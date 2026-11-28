@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Model files and training checkpoints (hundreds of MB)
+my-gpt2/
+checkpoints/
+
+# Downloaded dataset (recreated by prepare_data.py)
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor and notebook files
+.vscode/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
